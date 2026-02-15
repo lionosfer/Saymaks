@@ -1,0 +1,2 @@
+# Saymaks
+Stok sayım Azaltın 
